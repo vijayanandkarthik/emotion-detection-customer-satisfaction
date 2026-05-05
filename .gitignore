@@ -1,0 +1,15 @@
+# Large model files
+models/
+data/
+audio_speech_actors_01-24/
+crema/
+tess/
+savee/
+outputs/
+__pycache__/
+*.h5
+*.pkl
+*.zip
+*.pyc
+.env
+*.egg-info/
